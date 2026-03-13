@@ -1,0 +1,346 @@
+{
+  "picture": {
+    "hidden": false,
+    "url": "https://storage.rxresu.me/clp9ftfzj03ci9hun2f8abmlz/pictures/i7ubygx1qzglni4gcq0qm51c.jpg",
+    "size": 64,
+    "rotation": 0,
+    "aspectRatio": 1,
+    "borderRadius": 0,
+    "borderColor": "rgba(0, 0, 0, 0)",
+    "borderWidth": 0,
+    "shadowColor": "rgba(0, 0, 0, 0.5)",
+    "shadowWidth": 0
+  },
+  "basics": {
+    "name": "Baptiste HARDY",
+    "headline": "Développeur Fullstack Sénior & DevOps",
+    "email": "baptiste@hardy.sh",
+    "phone": "07 82 92 11 86",
+    "location": "Lyon (69004), France",
+    "website": {
+      "url": "https://hardy.sh",
+      "label": ""
+    },
+    "customFields": []
+  },
+  "summary": {
+    "title": "Résumé",
+    "columns": 1,
+    "hidden": false,
+    "content": "<p>Développeur Fullstack &amp; DevOps avec 6 ans d'expérience spécialisé dans l'écosystème Symfony et les architectures microservices. Expert en CI/CD et conformité ISO 27001/27002, passionné par l'innovation technique et le mentorat d'équipe.</p>"
+  },
+  "sections": {
+    "profiles": {
+      "title": "PROFILS",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "fbjjdb4knpr45887j8gvqisy",
+          "hidden": false,
+          "icon": "github",
+          "network": "GitHub",
+          "username": "baptistehardy",
+          "website": {
+            "url": "https://github.com/baptistehardy",
+            "label": ""
+          }
+        },
+        {
+          "id": "c2rzy6osrr4w7b3cossvbaw0",
+          "hidden": false,
+          "icon": "linkedin",
+          "network": "LinkedIn",
+          "username": "baptiste-hardy",
+          "website": {
+            "url": "https://linkedin.com/in/baptiste-hardy",
+            "label": ""
+          }
+        }
+      ]
+    },
+    "experience": {
+      "title": "Expérience",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "eqc0ett5m1f6yjn19q6708xj",
+          "hidden": false,
+          "company": "C'Chartres Innovations Numériques (C'CIN)",
+          "position": "Lead développeur ",
+          "location": "Chartres (28000)",
+          "period": "2019-2025",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<ul><li><p>Conception et développement d'applications web front &amp; back avec PHP &amp; Symfony avec React &amp; API REST (OpenAPI v3)</p></li><li><p>Elaboration et rédaction de procédures et documents techniques pour  conformité ISO 27001/27002 avec l'établissement de standards de code</p></li><li><p>Revues de code, validation des merge requests, mentorat et standardisation des pratiques, application de la méthode Agile</p></li><li><p>Conception &amp; mise en place de pipelines GitLab CI/CD de bout en bout (build, tests, scan qualité, déploiement) avec Docker (Compose), divisant par 3 le temps de mise en production et fiabilisant le rollback</p></li><li><p>Développement d'applications mobiles multiplateformes avec Flutter &amp; React Native pour iOS et Android</p></li><li><p>Implémentation SSO OAuth2, webhooks &amp; communication en temps réel (SSE)</p></li><li><p>Architecture de systèmes d'interconnexion &amp; microservices</p></li><li><p>Maquettage (user journey, wireframing, prototypage) et implémentation d'interfaces avec React, TypeScript, Vite &amp; Tailwind CSS</p></li></ul><p></p>",
+          "roles": []
+        }
+      ]
+    },
+    "education": {
+      "title": "Éducation",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "mphrumi5nk8vv4s3w9avgoxn",
+          "hidden": false,
+          "school": "BTS SIO (Services Informatiques aux Organisations)",
+          "degree": "",
+          "area": "Lycée Fulbert (Chartres)",
+          "grade": "",
+          "location": "",
+          "period": "2017-2019",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p>Stage de 8 semaines aux Ateliers du R.O.I. (Symfony 3/4, Twig)</p>"
+        },
+        {
+          "id": "i81f6gtvujhf0dwyjtxx5z4x",
+          "hidden": false,
+          "school": "Licence professionnelle web/mobile",
+          "degree": "",
+          "area": "Université d'Orléans",
+          "grade": "",
+          "location": "",
+          "period": "2019-2020",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p>Alternance à C'CIN</p>"
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    },
+    "skills": {
+      "title": "compétences",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "ds6qckh6nv2wrlzipk0z1tdh",
+          "hidden": false,
+          "icon": "",
+          "name": "Langages",
+          "proficiency": "PHP 5-8, HTML5/CSS3, JavaScript/TypeScript",
+          "level": 0,
+          "keywords": []
+        },
+        {
+          "id": "o1nxgpg2gndcx1fqo0iyv0xi",
+          "hidden": false,
+          "icon": "",
+          "name": "Framework",
+          "proficiency": "Symfony 4-7, API Platform, React, React Native, Flutter, NextJS, Express, NodeJS/Deno",
+          "level": 0,
+          "keywords": []
+        },
+        {
+          "id": "hksrwj7i89gd229gecmubf1p",
+          "hidden": false,
+          "icon": "",
+          "name": "Bases de données",
+          "proficiency": "PostgreSQL, MySQL, Redis",
+          "level": 0,
+          "keywords": []
+        },
+        {
+          "id": "u9qqd0i8j2kqmjh40id6nk3w",
+          "hidden": false,
+          "icon": "",
+          "name": "DevOps & Observabilité",
+          "proficiency": "Docker Compose, GitLab CI/CD, OpenTelemetry, Prometheus, Grafana",
+          "level": 0,
+          "keywords": []
+        },
+        {
+          "id": "af4k05dcllg998kdoioa5k2k",
+          "hidden": false,
+          "icon": "",
+          "name": "Outils",
+          "proficiency": "Git, Figma, Linux/Windows/MacOS, Vite, Tailwind CSS, Storybook, FrankenPHP, Swagger, FFMPEG",
+          "level": 0,
+          "keywords": []
+        },
+        {
+          "id": "l9gwvlmqvq9rc69g9slhmki4",
+          "hidden": false,
+          "icon": "",
+          "name": "Méthodes & Qualité",
+          "proficiency": "Agile/Scrum, ISO27001/ISO27002",
+          "level": 0,
+          "keywords": []
+        }
+      ]
+    },
+    "languages": {
+      "title": "Langues",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "m8k4d3gj6wsj94miullabjh4",
+          "hidden": false,
+          "language": "Français",
+          "fluency": "Natif",
+          "level": 0
+        },
+        {
+          "id": "ile6l3vht33bezwnav0eqa8z",
+          "hidden": false,
+          "language": "Anglais",
+          "fluency": "C1",
+          "level": 0
+        }
+      ]
+    },
+    "interests": {
+      "title": "Intérêts",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "jnu2hzlv3ldnf8fcjtzn4m0f",
+          "hidden": false,
+          "icon": "",
+          "name": "Photographie",
+          "keywords": []
+        },
+        {
+          "id": "bf2rciajjmqvd7ghnt2df3zf",
+          "hidden": false,
+          "icon": "",
+          "name": "Vélo",
+          "keywords": []
+        },
+        {
+          "id": "iplc413etofv8z3tntg03mra",
+          "hidden": false,
+          "icon": "",
+          "name": "Randonnée",
+          "keywords": []
+        },
+        {
+          "id": "l86vrh2j6ib86vkga6nghtcg",
+          "hidden": false,
+          "icon": "",
+          "name": "Jeux vidéo",
+          "keywords": []
+        }
+      ]
+    },
+    "awards": {
+      "title": "Awards",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    },
+    "certifications": {
+      "title": "Certifications",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    },
+    "publications": {
+      "title": "Publications",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    },
+    "volunteer": {
+      "title": "Volunteering",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    },
+    "references": {
+      "title": "References",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    }
+  },
+  "customSections": [],
+  "metadata": {
+    "template": "pikachu",
+    "layout": {
+      "sidebarWidth": 35,
+      "pages": [
+        {
+          "fullWidth": false,
+          "main": [
+            "summary",
+            "experience",
+            "projects",
+            "volunteer",
+            "skills",
+            "references"
+          ],
+          "sidebar": [
+            "profiles",
+            "certifications",
+            "awards",
+            "publications",
+            "education",
+            "languages",
+            "interests"
+          ]
+        }
+      ]
+    },
+    "css": {
+      "enabled": true,
+      "value": "# Display font\n@import url('https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap');\n# Title font\n@import url('https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap');\n# Text font\n@import url('https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300..700&display=swap');\n\n* {\n#outline: 1px solid #000;\n\t#outline-offset: 4px;\n}\n.text-base {\n  font-family: \"Martian Mono\", monospace;\n  font-optical-sizing: auto;\n  font-weight: 600;\n  font-style: normal;\n  font-variation-settings: \"wdth\" 100;\n  font-size: 1.4em;\n  text-transform: uppercase;\n}\n\n.main .text-2xl {\nfont-family: \"Rubik Mono One\", monospace;\n  font-weight: 600;\n  font-size: 2.2em;\n  font-style: normal;\n  text-transform: uppercase;\n  letter-spacing: 4px;\n}\n\nimg {\n    color: 'white';\n}\n\nh4 {\nborder-bottom-width: 2px !important;\n}"
+    },
+    "page": {
+      "gapX": 4,
+      "gapY": 6,
+      "marginX": 24,
+      "marginY": 24,
+      "format": "a4",
+      "locale": "en-US",
+      "hideIcons": false
+    },
+    "design": {
+      "level": {
+        "icon": "star",
+        "type": "circle"
+      },
+      "colors": {
+        "primary": "rgba(124, 58, 237, 1)",
+        "text": "rgba(0, 0, 0, 1)",
+        "background": "rgba(255, 255, 255, 1)"
+      }
+    },
+    "typography": {
+      "body": {
+        "fontFamily": "IBM Plex Sans",
+        "fontWeights": [
+          "400"
+        ],
+        "fontSize": 10.125,
+        "lineHeight": 1.5
+      },
+      "heading": {
+        "fontFamily": "IBM Plex Sans",
+        "fontWeights": [
+          "600"
+        ],
+        "fontSize": 13.125,
+        "lineHeight": 1.5
+      }
+    },
+    "notes": ""
+  }
+}
